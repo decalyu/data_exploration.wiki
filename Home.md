@@ -1,6 +1,6 @@
 📊 **Data Exploration & Management** 📂
 
-Welcome to the next workshop of your AI journey! 🚀 In this workshop, you’ll learn how to explore and manage data using Jupyter Notebooks and build a Linear Regression model. Data is the foundation of AI, and understanding how to work with it is a key skill. Let’s dive in! 🌊
+Welcome to the next workshop of your AI journey! 🚀 In this workshop, you’ll learn how to explore and manage data using Jupyter Notebooks. Data is the foundation of AI, and understanding how to work with it is a key skill. Let’s dive in! 🌊
 
 ---
 
@@ -9,7 +9,6 @@ Welcome to the next workshop of your AI journey! 🚀 In this workshop, you’ll
 - How to load and explore data in Jupyter Notebooks.
 - How to clean and organize data for AI projects.
 - How to visualize data to uncover patterns and insights.
-- How to build and evaluate a Linear Regression model.
 
 ---
 
@@ -110,32 +109,7 @@ print("Summary statistics displayed! 🎉")
 
 ---
 
-### 4. Clean the Data 🧹
-
-#### **Check for Missing Values**
-
-```python
-# Check if there are any missing values in the dataset
-print("Missing values:")
-print(data.isnull().sum())
-
-# Print a confirmation message
-print("Missing values checked! 🎉")
-```
-
-#### **Remove Duplicates**
-
-```python
-# Remove any duplicate rows from the dataset
-data = data.drop_duplicates()
-
-# Print a confirmation message
-print("Duplicate rows removed! 🎉")
-```
-
----
-
-### 5. Visualize the Data 📊
+### 4. Visualize the Data 📊
 
 #### **Import Visualization Libraries**
 
@@ -163,56 +137,33 @@ plt.show()
 print("Scatter plot created successfully! 🎉")
 ```
 
----
-
-### 6. Build a Linear Regression Model 📈
-
-#### **Import Linear Regression Libraries**
+#### **Create a Bar Chart for Species Count**
 
 ```python
-# Import LinearRegression from scikit-learn
-from sklearn.linear_model import LinearRegression
+# Count different species
+data['species_name'] = data['species'].map({0: 'Setosa', 1: 'Versicolor', 2: 'Virginica'})
+species_counts = data['species_name'].value_counts()
+
+# Create a bar chart
+plt.figure(figsize=(6,4))
+sns.barplot(x=species_counts.index, y=species_counts.values)
+
+# Set titles and labels
+plt.xlabel("Species")
+plt.ylabel("Count")
+plt.title("Distribution of Iris Species")
+plt.show()
 
 # Print a confirmation message
-print("Linear Regression library imported successfully! 🎉")
+print("Bar chart for species distribution created successfully! 🎉")
 ```
-
-#### **Prepare the Data**
-
-```python
-# Define the features (X) and target (y)
-X = data[['petal length (cm)']]  # Feature: petal length
-y = data['petal width (cm)']    # Target: petal width
-
-# Print a confirmation message
-print("Data prepared for Linear Regression! 🎉")
-```
-
-#### **Train the Model**
-
-```python
-# Create the Linear Regression model
-model = LinearRegression()
-
-# Train the model using the data
-model.fit(X, y)
-
-# Print a confirmation message
-print("Linear Regression model trained successfully! 🎉")
-```
-
----
-
-🔮 **Quick Challenge** 🏆
-
-Modify the model to predict **sepal width** based on **sepal length** instead of petal width and length. Try it out!
 
 ---
 
 🔧 **Troubleshooting Tips** 🔨
 
 - **Plot Not Showing?** Make sure you’ve imported matplotlib and seaborn.
-- **Dataset Not Loading?** Check your internet connection and ensure required libraries are installed.
+- **Dataset Not Loading?** Ensure the necessary libraries are installed.
 
 ---
 
@@ -220,12 +171,12 @@ Modify the model to predict **sepal width** based on **sepal length** instead of
 
 - [Pandas Documentation](https://pandas.pydata.org/docs/)
 - [Matplotlib Tutorial](https://matplotlib.org/stable/contents.html)
-- [Seaborn Tutorial](https://seaborn.pydata.org/)
-- [Scikit-learn Linear Regression](https://scikit-learn.org/stable/modules/linear_model.html)
+- [Seaborn Documentation](https://seaborn.pydata.org/)
 
 ---
 
 🚀 **Next Steps**
 
 Ready for more? Head over to the next section: **🤖 Simple ML Model**
+
 
