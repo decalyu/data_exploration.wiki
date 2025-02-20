@@ -37,7 +37,7 @@ For example, a dataset about flowers might have columns like **sepal length**, *
 
 ### 2. What are Libraries? 📚
 
-**Libraries** in Python (Python is a programming language—just like how we use English or Spanish to communicate with people, Python is a language that lets us communicate with computers! 🖥️💬) are pre-written collections of code that help us perform tasks more easily. Instead of writing everything from scratch, we can **import** these libraries and use their functions.
+**Libraries** in Python are pre-written collections of code that help us perform tasks more easily. Instead of writing everything from scratch, we can **import** these libraries and use their functions.
 
 For example:
 - **pandas** 📊: Helps us work with structured data like tables.
@@ -131,7 +131,7 @@ A **scatter plot** is a type of graph used to show the relationship between two 
 
 Scatter plots help us **see patterns, trends, or clusters** in data. 📈
 
-#### **Create a Scatter Plot**
+`#### **Create a Scatter Plot**`
 
 ```python
 # Create a scatter plot showing sepal length vs. sepal width, with different colors for different species 🌿
