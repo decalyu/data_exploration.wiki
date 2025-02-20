@@ -164,12 +164,16 @@ species_counts = data['species'].value_counts()
 # Create a bar chart showing the distribution of different species 📊
 sns.barplot(x=species_counts.index, y=species_counts.values)
 
-# Set chart title and axis labels 🎯
+# Set the label for the x-axis, which represents the species categories 🏷️
 plt.xlabel("Species")
+
+# Set the label for the y-axis, which represents the count of each species 🔢
 plt.ylabel("Count")
+
+# Set the title of the chart to explain what it represents 🎯
 plt.title("Distribution of Iris Species")
 
-# Show the plot 📊
+# Display the bar chart 📊
 plt.show()
 
 # Print a confirmation message ✅
