@@ -131,7 +131,7 @@ A **scatter plot** is a type of graph used to show the relationship between two 
 
 Scatter plots help us **see patterns, trends, or clusters** in data. 📈
 
-`#### **Create a Scatter Plot**`
+#### **Create a Scatter Plot**`
 
 ```python
 # Create a scatter plot showing sepal length vs. sepal width, with different colors for different species 🌿
