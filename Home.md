@@ -37,7 +37,7 @@ For example, a dataset about flowers might have columns like **sepal length**, *
 
 ### 2. What are Libraries? 📚
 
-**Libraries** in Python are pre-written collections of code that help us perform tasks more easily. Instead of writing everything from scratch, we can **import** these libraries and use their functions.
+**Libraries** in Python (Python is a programming language—just like how we use English or Spanish to communicate with people, Python is a language that lets us communicate with computers! 🖥️💬) are pre-written collections of code that help us perform tasks more easily. Instead of writing everything from scratch, we can **import** these libraries and use their functions.
 
 For example:
 - **pandas** 📊: Helps us work with structured data like tables.
